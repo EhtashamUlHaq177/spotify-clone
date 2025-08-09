@@ -1,0 +1,140 @@
+body{
+    background-color: rgb(210, 128, 21);
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    
+}
+
+nav ul {
+   
+    background-color: black;
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    color: white;
+    height: 50px;
+    
+
+}
+.brand img{
+    width: 50px;
+    padding: 0 8px;
+}
+.brand{
+    display: flex;
+    align-items: center;
+    font-size: 1.3rem;
+    font-weight: bolder;
+ 
+}
+nav ul li {
+    padding: 0 8px;
+}
+.bottom{
+    display: flex;
+    
+    height: 80px;
+    background-color: black;
+    color: white;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+.container{
+    height: 390px;
+    background-color: black;
+    color: white;
+    width: 80vw;
+    display: flex;
+    margin: 15px auto;
+    padding: 15px;
+    border-radius: 12px;
+    background-image: url('./bg.jpg');
+    background-size: contain;
+}
+
+h1{
+    margin-top: 0;
+}
+
+.icons i{
+    cursor: pointer;
+    padding: 7px 10px;
+}
+
+.songItem{
+    display: flex;
+    width: 350px;
+    height: 40px;
+    background-color: aliceblue;
+    color: black;
+    border-radius: 34px;
+    align-items: center;
+    justify-content: space-between;
+    margin: 15px;
+}
+
+.songItemPlay.fa-solid{
+    margin-right: 10px;
+}
+
+.songitemcontainer{
+    margin: 12px 0;
+}
+.songItem img{
+    height: 40px;
+    width: 40px;
+    border-radius: 35px;
+    margin: 0 23px;
+}
+.songItem i{
+    cursor: pointer;
+}
+
+.timestamp{
+    margin: 0 15px;
+}
+
+.songinfo{
+position: absolute;
+left: 10vw;
+}
+
+.songinfo img{
+opacity: 0;
+transition: 0.4s ease-in;
+}
+
+
+
+
+#current-time, #total-time {
+    font-size: 14px;
+    color: #666;
+}
+.player-controls{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin: 5px 10px;
+}
+
+#myProgressBar{
+    margin: 5px 10px;
+    cursor: pointer;
+    width: 80%;
+}
+#currentTime{
+    margin-left: 80px;
+}
+#totalDuration{
+    margin-right: 80px;
+}
+.songsidegif{
+    opacity: 0;
+    padding:  3px 0;
+}
