@@ -7,13 +7,15 @@ body{
 }
 
 nav ul {
+    margin-top: 0;
+    margin-bottom: 16px;
    
     background-color: black;
     list-style-type: none;
     display: flex;
     align-items: center;
     color: white;
-    height: 50px;
+    height: 60px;
     
 
 }
@@ -34,7 +36,7 @@ nav ul li {
 .bottom{
     display: flex;
     
-    height: 80px;
+    height: 110px;
     background-color: black;
     color: white;
     justify-content: center;
@@ -54,6 +56,8 @@ nav ul li {
     border-radius: 12px;
     background-image: url('./bg.jpg');
     background-size: contain;
+    background-repeat: no-repeat; /* 👈 prevents image repetition */
+  background-position: center;
 }
 
 h1{
@@ -137,4 +141,75 @@ transition: 0.4s ease-in;
 .songsidegif{
     opacity: 0;
     padding:  3px 0;
+}
+
+
+
+
+
+@media(min-width:620px)and (max-width:750px){
+    .songItem{
+    display: flex;
+    width: 280px;
+    height: 40px;
+    background-color: aliceblue;
+    color: black;
+    border-radius: 34px;
+    align-items: center;
+    justify-content: space-between;
+    margin: 15px;
+}
+}
+
+
+
+
+@media(min-width:310px)and (max-width:619.99px){
+    
+    .container{
+    height: 320px;
+   
+}
+    .songItem{
+   
+    width: 260px;
+    margin-left: 0;
+   
+}
+.songItem img{
+    height: 40px;
+    width: 40px;
+    border-radius: 35px;
+    margin: 0 10px;
+
+
+}
+.container{
+    height: 450px;
+}
+.bottom{
+    height: 110px;
+}
+#currentTime{
+    margin-left: 20px;
+}
+#totalDuration{
+    margin-right: 20px;
+}
+
+nav ul{
+    margin: 0;
+   padding-left: 0;
+  
+}
+.songinfo{
+position: absolute;
+left: 33vw;
+top: 600px;
+
+}
+
+
+
+
 }
